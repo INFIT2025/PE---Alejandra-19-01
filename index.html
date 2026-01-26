@@ -69,6 +69,8 @@
         ::-webkit-scrollbar-track { background: #0a0a0a; }
         ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
         ::-webkit-scrollbar-thumb:hover { background: #FFD700; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-infit-gold selection:text-black">
@@ -99,14 +101,14 @@
                 </div>
                 <div class="text-right md:text-left">
                     <p class="text-infit-gold text-xs font-bold uppercase tracking-wider mb-1"><i class="fas fa-dumbbell mr-1"></i> Frecuencia</p>
-                    <p class="text-sm text-gray-200">4 Días / Semana</p>
+                    <p class="text-sm text-gray-200">5 Días / Semana</p>
                 </div>
             </div>
             
             <div class="mt-4 bg-infit-gold/10 border border-infit-gold/20 p-3 rounded-lg flex items-start gap-3">
                 <i class="fas fa-bolt text-infit-gold mt-1"></i>
                 <p class="text-xs text-gray-300">
-                    <strong class="text-infit-gold uppercase">Nota de Sistema:</strong> Reps <span class="text-white font-bold underline decoration-infit-gold">12 / 10 / 8 / 6</span> (Progresiones). Descanso de 1 min entre series. Series totales: 4 por ejercicio.
+                    <strong class="text-infit-gold uppercase">Nota de Sistema:</strong> Reps <span class="text-white font-bold underline decoration-infit-gold">12 / 10 / 8 / 6</span> (Progresiones). Descanso de 1 min entre series. Series totales: 4 por ejercicio. Al finalizar la rutina integra de 10 -15 minutos de cardio a ritmo ligero  
                 </p>
             </div>
         </div>
@@ -184,7 +186,7 @@
 
                     <div class="border-t border-gray-800 pt-4">
                         <h4 class="text-infit-gold font-bold text-sm mb-2 uppercase tracking-widest italic">Ciclo de Entrenamiento:</h4>
-                        <p class="text-gray-300 text-sm italic">El cuerpo se adapta rápidamente. Para evitar estancamientos, se recomienda cambiar tu rutina cada 4 semanas.</p>
+                        <p class="text-gray-300 text-sm italic">El cuerpo se adapta rápidamente. Para evitar estancamientos, se recomienda cambiar tu rutina <strong>cada 4 semanas.</strong></p>
                     </div>
                 </div>
 
@@ -216,9 +218,9 @@
                         <h3 class="font-bold text-xl text-white mb-4 flex items-center font-heading italic uppercase">
                             <i class="fas fa-apple-alt mr-2 text-infit-gold"></i> Nutrición
                         </h3>
-                        <p class="text-sm text-gray-300 mb-4">La nutrición adecuada es el <strong>70% de tus resultados</strong>. Come alimentos reales y evita procesados.</p>
+                        <p class="text-sm text-gray-300 mb-4">La nutrición adecuada es el <strong>70% -80% de tus resultados</strong>. Come alimentos reales y evita procesados.</p>
                         <div class="bg-infit-gold/5 p-3 rounded border border-infit-gold/20">
-                            <p class="text-[10px] text-infit-gold font-bold uppercase tracking-tighter text-center">EN INFIT TAMBIÉN TE PODEMOS APOYAR CON TU PLAN PERSONALIZADO</p>
+                            <p class="text-[10px] text-infit-gold font-bold uppercase tracking-tighter text-center">  RECOMIENDA A ALGUN AMIGO FAMILIAR O CONOCIDO PARA QUE ADQUIERA SU PLAN DE ENTRENAMIENTO Y/O ALIMENTACION, Y LLEVATE UN DETALLE SORPRESA 🎁</p>
                         </div>
                     </div>
 
@@ -252,65 +254,14 @@
     </footer>
 
     <script>
-        const schedule = [
-            {
-                id: 'lunes',
-                label: 'Lunes',
-                focus: 'Inferior (Posterior)',
-                structure: [
-                    { name: 'Hip Thrust (Mancuerna)', video: "https://www.youtube.com/shorts/HSNK3I3H6Tw" },
-                    { name: 'Sentadilla Sumo (Mancuerna)', video: "https://www.youtube.com/shorts/VMOLFxrG3Zs" },
-                    { name: 'Peso Muerto (Mancuerna)', video: "https://www.youtube.com/shorts/ouCmzj8hvls" },
-                    { name: 'Flexiones (Curl Femoral/Isquios)', video: "https://www.youtube.com/shorts/6JQflLWhKfg" },
-                    { name: 'Costurera', video: "https://www.youtube.com/shorts/OaRuiLklB-k" },
-                    { name: 'Mountain Climbers', video: "https://www.youtube.com/shorts/7W4JEfEKuC4", type: 'abs' }
-                ]
-            },
-            {
-                id: 'martes',
-                label: 'Martes',
-                focus: 'Superior (Empuje)',
-                structure: [
-                    { name: 'Press Horizontal (Mancuerna)', video: "https://www.youtube.com/shorts/QHJKxwxJnJQ" },
-                    { name: 'Press Inclinado (Mancuerna)', video: "https://www.youtube.com/shorts/a64mtMHyPfY" },
-                    { name: 'Press Militar (Mancuerna)', video: "https://www.youtube.com/shorts/0434douBSU4" },
-                    { name: 'Laterales (Mancuerna)', video: "https://www.youtube.com/shorts/zEANAIh1l9g" },
-                    { name: 'Curl de Bíceps (Mancuerna)', video: "https://www.youtube.com/shorts/r-BR6kfLUT4" },
-                    { name: 'Martillo Bíceps (Mancuerna)', video: "https://www.youtube.com/shorts/Oat8Gwahvw4" }
-                ]
-            },
-            {
-                id: 'miercoles',
-                label: 'Miércoles',
-                focus: 'Superior (Tracción)',
-                structure: [
-                    { name: 'Jalón Abierto (Polea)', video: "https://www.youtube.com/shorts/9PfMG7pjIYU" },
-                    { name: 'Jalón Cerrado (Maneral en V)', video: "https://www.youtube.com/shorts/RRLRFWxMkvA" },
-                    { name: 'Remo Sentado (Polea)', video: "https://www.youtube.com/shorts/own3uEE4wP8" },
-                    { name: 'Extensión con Cuerda (Tríceps)', video: "https://www.youtube.com/shorts/4NWWB0f0vzQ" },
-                    { name: 'Copa (Tríceps)', video: "https://www.youtube.com/shorts/m4MHwioXgw0" },
-                    { name: 'Tijeras Verticales', video: "https://www.youtube.com/shorts/3S9GgIzcJjo", type: 'abs' }
-                ]
-            },
-            {
-                id: 'viernes',
-                label: 'Viernes',
-                focus: 'Inferior (Cuádriceps)',
-                structure: [
-                    { name: 'Sentadilla Goblet (Mancuerna)', video: "https://www.youtube.com/shorts/pSnkNE2TOSQ" },
-                    { name: 'Presa', video: "https://www.youtube.com/shorts/jZwHiPIuWMQ" },
-                    { name: 'Extensiones', video: "https://www.youtube.com/shorts/S50jrJDzO4M" },
-                    { name: 'Desplantes', video: "https://www.youtube.com/shorts/h8T5Bx0d0fk" },
-                    { name: 'Costurera', video: "https://www.youtube.com/shorts/OaRuiLklB-k" },
-                    { name: 'Mountain Climbers', video: "https://www.youtube.com/shorts/7W4JEfEKuC4", type: 'abs' }
-                ]
-            }
-        ];
-
-        let activeDayId = 'lunes';
+        // DATOS INYECTADOS DINÁMICAMENTE POR LA HERRAMIENTA GENERADORA
+        const schedule = [{"id":"day1769464846036","label":"Martes","focus":"Pierna (Posterior)","rest":"1 min","exercises":[{"name":"Hip thrust (Mancuerna)","video":"https://www.youtube.com/shorts/HSNK3I3H6Tw","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Sentadilla Sumo (mancuerna)","video":"https://www.youtube.com/shorts/VMOLFxrG3Zs","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Peso Muerto (Mancuerna)","video":"https://www.youtube.com/shorts/ouCmzj8hvls","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Flexiones (Curl Femoral/Isquios)","video":"https://www.youtube.com/shorts/6JQflLWhKfg","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Costurera","video":"https://www.youtube.com/shorts/OaRuiLklB-k","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"mountain climbers","video":"https://www.youtube.com/shorts/7W4JEfEKuC4","reps":"Reps 12 / 10 / 8 / 6","type":"abs"}]},{"id":"day1769465044485","label":"Miércoles","focus":"Superior ","rest":"1 min","exercises":[{"name":"Press Horizontal (Mancuerna)","video":"https://www.youtube.com/shorts/QHJKxwxJnJQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Press inclinado (Mancuerna)","video":"https://www.youtube.com/shorts/a64mtMHyPfY","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Press Militar (Mancuerna)","video":"https://www.youtube.com/shorts/0434douBSU4","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Laterales (Mancuerna)","video":"https://www.youtube.com/shorts/zEANAIh1l9g","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Curl de Bíceps (Mancuerna)","video":"https://www.youtube.com/shorts/r-BR6kfLUT4","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Martillo Bíceps (Mancuerna)","video":"https://www.youtube.com/shorts/Oat8Gwahvw4","reps":"Reps 12 / 10 / 8 / 6","type":"normal"}]},{"id":"day1769465198062","label":"Jueves","focus":"Superior","rest":"1 min","exercises":[{"name":"Jalón Abierto (Polea)","video":"https://www.youtube.com/shorts/9PfMG7pjIYU","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Jalón Cerrado (Polea -Maneral en V)","video":"https://www.youtube.com/shorts/RRLRFWxMkvA","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Remo Sentado (Polea)","video":"https://www.youtube.com/shorts/own3uEE4wP8","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Extensión con Cuerda (Tríceps)","video":"https://www.youtube.com/shorts/4NWWB0f0vzQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Copa  (Tríceps)","video":"https://www.youtube.com/shorts/m4MHwioXgw0","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Tijeras Verticales","video":"https://www.youtube.com/shorts/3S9GgIzcJjo","reps":"Reps 12 / 10 / 8 / 6","type":"abs"}]},{"id":"day1769465317718","label":"Viernes","focus":"Pierna (Frontal)","rest":"1 min","exercises":[{"name":"Sentadilla Goblet (Mancuerna)","video":"https://www.youtube.com/shorts/pSnkNE2TOSQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Prensa","video":"https://www.youtube.com/shorts/jZwHiPIuWMQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Extensiones","video":"https://www.youtube.com/shorts/S50jrJDzO4M","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Desplantes","video":"https://www.youtube.com/shorts/h8T5Bx0d0fk","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Costurera","video":"https://www.youtube.com/shorts/OaRuiLklB-k","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"mountain climbers","video":"https://www.youtube.com/shorts/7W4JEfEKuC4","reps":"4 Series de 12","type":"abs"}]},{"id":"day1769465488221","label":"Sábado","focus":"Full Body: Base y Estabilidad","rest":"1 min","exercises":[{"name":"Press Horizontal (Mancuerna)","video":"https://www.youtube.com/shorts/QHJKxwxJnJQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Jalón Abierto (Polea)","video":"https://www.youtube.com/shorts/9PfMG7pjIYU","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Press Militar (Mancuerna)","video":"https://www.youtube.com/shorts/0434douBSU4","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Curl de Bíceps (Mancuerna)","video":"https://www.youtube.com/shorts/r-BR6kfLUT4","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Extensión con Cuerda (Tríceps)","video":"https://www.youtube.com/shorts/4NWWB0f0vzQ","reps":"Reps 12 / 10 / 8 / 6","type":"normal"},{"name":"Tijeras Verticales","video":"https://www.youtube.com/shorts/3S9GgIzcJjo","reps":"4 Series de 12","type":"abs"},{"name":"Tijeras Horizontales","video":"https://www.youtube.com/shorts/nJekmdAhWnM","reps":"Reps 12 / 10 / 8 / 6","type":"abs"}]}];
+        let activeDayId = schedule.length > 0 ? schedule[0].id : null;
 
         function renderDaySelector() {
             const container = document.getElementById('daySelector');
+            if(!activeDayId) { container.innerHTML = ''; return; }
+
             container.innerHTML = schedule.map(day => {
                 const isActive = day.id === activeDayId;
                 return `
@@ -323,6 +274,8 @@
 
         function renderWorkout() {
             const container = document.getElementById('workoutContainer');
+            if(!activeDayId) { container.innerHTML = '<p class="text-gray-500 text-center">Sin días de entrenamiento.</p>'; return; }
+            
             const day = schedule.find(d => d.id === activeDayId);
             if (!day) return;
 
@@ -331,13 +284,17 @@
                     <h2 class="text-4xl font-heading font-bold text-white mb-2 italic uppercase tracking-tighter">${day.focus}</h2>
                     <div class="inline-flex items-center bg-infit-gold/10 px-4 py-2 rounded border border-infit-gold/30">
                         <i class="fas fa-clock text-infit-gold mr-2"></i>
-                        <span class="text-xs font-bold text-infit-gold uppercase tracking-widest">Descanso: 1 min</span>
+                        <span class="text-xs font-bold text-infit-gold uppercase tracking-widest">Descanso: ${day.rest}</span>
                     </div>
                 </div>
                 <div class="space-y-4 animate-fade-in">`;
 
-            day.structure.forEach((ex, idx) => {
+            day.exercises.forEach((ex, idx) => {
                 const isAbs = ex.type === 'abs';
+                const badgeHTML = isAbs 
+                    ? `<span class="bg-infit-gold/20 text-infit-gold text-[10px] px-2 py-1 rounded font-bold uppercase tracking-tighter italic">Al fallo técnico</span>`
+                    : `<span class="pyramid-indicator">${ex.reps}</span>`;
+
                 html += `
                     <div class="bg-infit-card rounded-xl p-5 border border-gray-800 flex justify-between items-center group hover:border-infit-gold/50 transition-all hover:translate-x-1">
                         <div class="flex items-center gap-4">
@@ -346,10 +303,7 @@
                                 <h3 class="font-bold text-white text-lg">${ex.name}</h3>
                                 <div class="flex flex-wrap gap-2 mt-2">
                                     <span class="bg-gray-800 text-[10px] px-2 py-1 rounded text-gray-300 uppercase font-bold">4 Series</span>
-                                    ${isAbs ? 
-                                        `<span class="bg-infit-gold/20 text-infit-gold text-[10px] px-2 py-1 rounded font-bold uppercase tracking-tighter italic">Al fallo técnico</span>` :
-                                        `<span class="pyramid-indicator">Prog.: 12 / 10 / 8 / 6 Reps</span>`
-                                    }
+                                    ${badgeHTML}
                                 </div>
                             </div>
                         </div>
@@ -369,7 +323,7 @@
 
         window.onload = () => {
             renderDaySelector();
-            setActiveDay('lunes');
+            if(activeDayId) setActiveDay(activeDayId);
         };
     </script>
 </body>
